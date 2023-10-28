@@ -12,3 +12,17 @@
 
 ### Sequence Diagram
 
+<img width="468" alt="Picture2" src="https://github.com/AbdulrhmanAissa/SeniorProject_AIDieticianSystem/assets/89867584/ce40fe78-f1e2-4078-9ef0-181fb8f9f244">
+
+
+### User Story 7: Health Metrics Tracking
+7. As a user, I want to track my weight, body measurements, and other health metrics over time.
+
+### Acceptance Criteria:
+- Provide a dedicated section for tracking weight, body measurements (e.g., waist, hips), and other health metrics (e.g., blood pressure, cholesterol levels).
+- Display historical data in graphs and charts for visual progress tracking.
+
+### Sequence Diagram
+
+
+
