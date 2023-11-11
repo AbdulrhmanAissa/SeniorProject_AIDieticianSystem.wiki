@@ -24,7 +24,7 @@
 
 ### Sequence Diagram
 
-
+<img width="468" alt="Picture8" src="https://github.com/AbdulrhmanAissa/SeniorProject_AIDieticianSystem/assets/89867584/200ec784-c974-40b8-8d2a-9116b50a23a3">
 
 
 ## Class Diagram
