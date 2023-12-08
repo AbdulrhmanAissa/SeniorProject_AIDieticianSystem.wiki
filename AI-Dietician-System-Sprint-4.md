@@ -11,7 +11,7 @@
 
 ### Sequence Diagram
 
-
+![Picture9](https://github.com/AbdulrhmanAissa/SeniorProject_AIDieticianSystem/assets/89867584/dad8253c-2612-48f0-adc9-2543ec1681a2)
 
 
 ## Class Diagram
